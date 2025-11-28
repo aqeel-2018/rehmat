@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Complex HTML Structure Demo</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid #000;
+        }
+
+        th,
+        td {
+            padding: 8px;
+            text-align: left;
+            vertical-align: top;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Complex HTML Structure Demo</h2>
+    <p>A sample page with tables, forms, and nested lists.</p> <!-- Registration Form -->
+    <h3>Registration Form</h3>
+    <form>
+        <fieldset>
+            <legend>Personal Information</legend> <label>Full Name:</label> <input type="text"
+                placeholder="Enter your name"><br><br> <label>Email Address:</label> <input type="email"
+                placeholder="Enter your email"><br><br> <label>Date of Birth:</label> <input type="date"><br><br>
+            <label>Gender:</label> <select>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Account Details</legend> <label>Username:</label> <input type="text"><br><br>
+            <label>Password:</label> <input type="password"><br><br> <input type="checkbox"> Accept Terms and Conditions
+        </fieldset> <br> <button type="submit">Submit</button>
+    </form> <br><br>
+     <!-- Complex Table Section -->
+    <hr>
+    <h3>Advanced Complex Table Structure</h3>
+    <table class="complex-table" aria-label="Employee table">
+        <thead>
+            <tr>
+                <th rowspan="2">Department</th>
+                <th class="emp-details-header" colspan="2">Employee Details</th>
+                <th rowspan="2">Performance</th>
+                <th rowspan="2">Actions</th>
+            </tr>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody> <!-- Development (2 employees) -->
+            <tr>
+                <td rowspan="2">Development</td>
+                <td> <strong>John Doe</strong><br> Team Lead </td>
+                <td>john@example.com</td>
+                <td>
+                    <div class="box"><strong>Q1 Progress</strong><br>Projects: 4<br>Rating: 8/10</div>
+                </td>
+                <td class="actions"> <button type="button">Edit</button> <button type="button">Remove</button> </td>
+            </tr>
+            <tr>
+                <td> <strong>Sarah Smith</strong><br> Senior Developer<br><br> <input type="text"
+                        placeholder="Enter new name" style="width:160px;"> </td>
+                <td> <input type="email" placeholder="Enter email" style="width:160px;"> </td>
+                <td>
+                    <ul style="margin:0 0 0 16px; padding:0;">
+                        <li>On Track</li>
+                        <li>Attends daily standups</li>
+                        <li>Completed 95% tasks</li>
+                    </ul>
+                </td>
+                <td class="actions"> <button type="button">Edit</button> <button type="button">Save</button> </td>
+            </tr> <!-- Human Resources (2 rows: existing HR + input row) -->
+            <tr>
+                <td rowspan="2">Human Resources</td>
+                <td> <strong>Ayesha Khan</strong> </td>
+                <td>ayesha@company.com</td>
+                <td>
+                    <div class="box"><strong>Interviews</strong><br>12 Conducted<br>Status: Good</div>
+                </td>
+                <td class="actions"><button type="button">Edit</button></td>
+            </tr>
+            <tr>
+                <td>Input New HR</td>
+                <td><input type="email" placeholder="hr@example.com" style="width:160px;"></td>
+                <td> <label style="display:block; font-size:13px;"> <select>
+                            <option>Active</option>
+                            <option>Inactive</option>
+                        </select> </label> </td>
+                <td class="actions"><button type="button">Save</button></td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="5" class="totals">Total Departments: 2 | Total Employees Listed: 4</td>
+            </tr>
+        </tfoot>
+    </table> <br>
+    <footer>&copy; 2025 Complex HTML Demo</footer>
+
+
+</body>
+
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Seminar Schedule Table</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            padding: 20px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            table-layout: fixed;
+        }
+
+        th,
+        td {
+            border: 4px solid #111;
+            padding: 12px;
+            text-align: center;
+            vertical-align: middle;
+            word-wrap: break-word;
+        }
+
+        /* header text sizes */
+        .title {
+            font-size: 28px;
+            font-weight: 700;
+        }
+
+        .section {
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .time {
+            font-size: 16px;
+        }
+
+        /* left Day column style */
+        .day {
+            width: 22%;
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        /* schedule columns */
+        .begin,
+        .end {
+            width: 14%;
+            font-size: 16px;
+        }
+
+        /* topic column */
+        .topic {
+            width: 50%;
+            font-size: 20px;
+        }
+
+        /* mak...
+        3 of 54
+} /* make inner cell text appear like in the image */
+        .small-line {
+            display: block;
+            padding: 6px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <table> <!-- Top header rows (multi-row/multi-col headers) -->
+        <tr>
+            <th class="day" rowspan="3">Day</th>
+            <th class="title" colspan="3">Seminar</th>
+        </tr>
+        <tr>
+            <th class="section" colspan="2">Schedule</th>
+            <th class="section" rowspan="1">Topic</th>
+        </tr>
+        <tr>
+            <th class="begin">Begin</th>
+            <th class="end">End</th>
+            <th class="topic"></th>
+        </tr> <!-- Monday: two topic items (we use rowspan for day + times) -->
+        <tr>
+        <tr>
+            <td class="day" rowspan="2">Monday</td>
+            <td class="begin time" rowspan="2">8:00 a.m.</td>
+            <td class="end time" rowspan="2">5:00 p.m.</td>
+            <td class="topic">Introduction to XML</td>
+        </tr>
+        <tr>
+            <td class="topic">Validity: DTD and Relax NG</td>
+        </tr> <!-- Tuesday: three separate schedule rows -->
+        <tr>
+            <td class="day">Tuesday</td>
+            <td class="begin time">8:00 a.m.</td>
+            <td class="end time">11:00 a.m.</td>
+            <td class="topic">XPath</td>
+        </tr>
+        <tr>
+            <td class="day">
+                <!-- this cell kept blank visually; alternate approach is use rowspan on "Tuesday" above. We place a repeated 'Tuesday' text to match image spacing. Remove if you prefer single 'Tuesday' label. -->
+                <!-- leave empty to simulate merged-looking layout -->
+            </td>
+            <td class="begin time">11:00 a.m.</td>
+            <td class="end time">2:00 p.m.</td>
+            <td class="topic">XSL Transformations</td>
+
+        <tr>
+            <td class="day" rowspan="2">Monday</td>
+            <td class="begin time" rowspan="2">8:00 a.m.</td>
+            <td class="end time" rowspan="2">5:00 p.m.</td>
+            <td class="topic">Introduction to XML</td>
+        </tr>
+        <tr>
+            <td class="topic">Validity: DTD and Relax NG</td>
+        </tr> <!-- Tuesday: three separate schedule rows -->
+        <tr>
+            <td class="day">Tuesday</td>
+            <td class="begin time">8:00 a.m.</td>
+            <td class="end time">11:00 a.m.</td>
+            <td class="topic">XPath</td>
+        </tr>
+        <tr>
+            <td class="day">
+                <!-- this cell kept blank visually; alternate approach is use rowspan on "Tuesday" above. We place a repeated 'Tuesday' text to match image spacing. Remove if you prefer single 'Tuesday' label. -->
+                <!-- leave empty to simulate merged-looking layout -->
+            </td>
+            <td class="begin time">11:00 a.m.</td>
+            <td class="end time">2:00 p.m.</td>
+            <td class="topic">XSL Transformations</td>
+        </tr>
+        <tr>
+            <td class="day"> <!-- leave empty cell like the image --> </td>
+            <td class="begin time">2:00 p.m.</td>
+            <td class="end time">5:00 p.m.</td>
+            <td class="topic"></td>
+        </tr> <!-- Wednesday -->
+        <tr>
+            <td class="day">Wednesday</td>
+            <td class="begin time">8:00 a.m.</td>
+            <td class="end time">12:00 p.m.</td>
+            <td class="topic">XSL Formatting Objects</td>
+        </tr>
+    </table>
+</body>
+
+</html>
